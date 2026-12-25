@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b12" />
+  <meta name="description" content="Studio IA — votre espace de création vidéo par intelligence artificielle." />
+  <title>Studio IA — Création vidéo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>studio<span class="brand-accent">ia</span></span></a>
+      <button class="new-project" id="newProject">＋ Nouvelle création</button>
+      <div class="nav-label">ESPACE DE TRAVAIL</div>
+      <a class="nav-item active" href="#"><span>◈</span> Générer une vidéo</a>
+      <a class="nav-item" href="#library"><span>▦</span> Mes créations</a>
+      <a class="nav-item" href="#characters"><span>♙</span> Personnages</a>
+      <div class="sidebar-bottom"><div class="avatar">U</div><div><strong>Mon espace</strong><small>Compte invité</small></div><span class="dots">•••</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="crumb">Studio</span><span class="slash">/</span><strong>Générateur vidéo</strong></div><div class="top-actions"><span class="status"><i></i> Infrastructure en préparation</span><button class="upgrade">Découvrir les offres ↗</button></div></header>
+      <section class="intro"><div class="eyebrow">✦ LE STUDIO CRÉATIF IA</div><h1>Donnez vie à vos <span>idées.</span></h1><p>Décrivez votre vision. Préparez votre prochaine vidéo.</p></section>
+      <section class="workspace">
+        <div class="composer">
+          <div class="tabs"><button class="tab active" data-mode="text">✧ Texte vers vidéo</button><button class="tab" data-mode="image">▧ Image vers vidéo</button></div>
+          <label for="prompt">VOTRE PROMPT</label>
+          <textarea id="prompt" placeholder="Décrivez la scène que vous imaginez… Soyez précis sur le sujet, le mouvement, l'ambiance et la caméra."></textarea>
+          <div class="prompt-hint"><span>✦</span> Astuce : décrivez le sujet, l'action, le décor et le style visuel.</div>
+          <div class="options">
+            <div class="option"><label for="ratio">FORMAT</label><select id="ratio"><option value="9:16">Portrait · 9:16</option><option value="16:9">Paysage · 16:9</option><option value="1:1">Carré · 1:1</option></select></div>
+            <div class="option"><label for="duration">DURÉE</label><select id="duration"><option value="5">5 secondes</option><option value="10" selected>10 secondes</option><option value="15">15 secondes</option></select></div>
+            <div class="option"><label for="quality">QUALITÉ</label><select id="quality"><option>Standard</option><option>Haute définition</option></select></div>
+          </div>
+          <button class="generate" id="generate">✦ Préparer ma génération <span>→</span></button>
+          <p class="fineprint">Aucune génération ni aucun crédit ne sera facturé tant qu'un fournisseur vidéo n'est pas connecté.</p>
+        </div>
+        <div class="preview">
+          <div class="preview-head"><strong>Aperçu du projet</strong><span class="pill">EN ATTENTE</span></div>
+          <div class="preview-screen"><div class="preview-icon">✧</div><strong>Votre prochaine création</strong><p>Votre vidéo apparaîtra ici après une génération réelle.</p></div>
+          <div class="preview-meta"><span>FORMAT <b id="formatMeta">9:16</b></span><span>DURÉE <b id="durationMeta">10 s</b></span></div>
+        </div>
+      </section>
+      <section class="bottom-grid" id="library"><div class="section-title"><div><h2>Vos créations</h2><p>Retrouvez ici vos vidéos générées.</p></div><span class="muted">0 vidéo</span></div><div class="empty-library"><span>▧</span><strong>Votre galerie est encore vide</strong><p>Vos créations apparaîtront ici.</p></div></section>
+      <footer><span>STUDIO IA</span><span>Une nouvelle façon de créer.</span><span id="health">Vérification du serveur…</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
